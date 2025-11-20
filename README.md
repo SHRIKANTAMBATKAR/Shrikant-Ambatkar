@@ -9,7 +9,7 @@
 
 - 💬 Ask me about **MERN Stack and java full stack**
 
-- 📫 How to reach me **sahilaglawe66@gmail.com**
+- 📫 How to reach me **shrikantambatkar8@gmail.com**
 
 - ⚡ Fun fact **I Love CCC , i.e Coding, cricket, Cinema**
 
@@ -26,4 +26,3 @@
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sahilaglawe&show_icons=true&locale=en" alt="sahilaglawe" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sahilaglawe&" alt="sahilaglawe" /></p>
